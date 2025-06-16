@@ -44,7 +44,7 @@ src/
 
 GitHub Actions를 활용해 Docker 이미지를 빌드하고 Docker Hub로 자동 배포합니다.
 
-#### Workflow: `.github/workflows/docker.yaml`
+**Workflow: `.github/workflows/docker.yaml`**
 
 * `main` 브랜치에 push 시 자동 실행
 * JDK 17 환경에서 Gradle 빌드
